@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.BanglaEpubConverter" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">#FBF9F5</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
